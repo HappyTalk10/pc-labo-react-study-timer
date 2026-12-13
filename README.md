@@ -17,8 +17,8 @@
 | --- | --- | --- | --- |
 | 第1回 | 画面を作る | `01_screen` | [Reactで学ぶ 学習タイマー開発（第1回）～画面を作る～【GitHub対応】](https://pc-labo.online/2026/10/10/learning-study-timer-development-with-react-part1/) |
 | 第2回 | タイマーを動かす | `02_timer` | [Reactで学ぶ 学習タイマー開発（第2回）～タイマーを動かす～【GitHub対応】](https://pc-labo.online/2026/10/11/learning-study-timer-development-with-react-part2/) |
-| 第3回 | ずれないタイマーにする | `03_accurate-timer` | |
-| 第4回 | アナログ時計で表示する | 準備中 | |
+| 第3回 | ずれないタイマーにする | `03_accurate-timer` | [Reactで学ぶ 学習タイマー開発（第3回）～ずれないタイマーにする～【GitHub対応】](https://pc-labo.online/2026/10/12/learning-study-timer-development-with-react-part3/) |
+| 第4回 | アナログ時計で表示する | `04_analog-clock` | |
 | 第5回 | 終了をお知らせする | 準備中 | |
 | 第6回 | 記録を保存する | 準備中 | |
 | 第7回 | 集計して公開する | 準備中 | |
